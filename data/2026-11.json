@@ -179,6 +179,96 @@
           "max": 12.84
         }
       }
+    },
+    {
+      "uuid": "11601dd1-82dd-4e9f-98e1-182b9c000a65",
+      "date": "2026-11-13",
+      "stockNumber": "600829",
+      "stockName": "人民同泰",
+      "price": 10.18,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "医药商业"
+      ],
+      "notion": [
+        "医药电商",
+        "医疗器械"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 3.62,
+          "max": 3.63
+        },
+        "neutral": {
+          "min": 6.45,
+          "max": 6.46
+        },
+        "optimistic": {
+          "min": 9.66,
+          "max": 9.67
+        }
+      }
+    },
+    {
+      "uuid": "b6d353bd-d2e2-40a0-b276-00b732fe42b4",
+      "date": "2026-11-13",
+      "stockNumber": "002647",
+      "stockName": "仁东控股",
+      "price": 8.03,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "多元金融"
+      ],
+      "notion": [
+        "移动支付",
+        "芯片"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 1.05,
+          "max": 1.06
+        },
+        "neutral": {
+          "min": 2.11,
+          "max": 2.12
+        },
+        "optimistic": {
+          "min": 4.39,
+          "max": 4.4
+        }
+      }
+    },
+    {
+      "uuid": "02ea05f8-e9c1-4cad-8ead-1b4f3e5e73ee",
+      "date": "2026-11-13",
+      "stockNumber": "600088",
+      "stockName": "中视传媒",
+      "price": 13.8,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "影视院线"
+      ],
+      "notion": [
+        "短剧游戏",
+        "文化传媒"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 10.23,
+          "max": 10.24
+        },
+        "neutral": {
+          "min": 13.45,
+          "max": 13.46
+        },
+        "optimistic": {
+          "min": 18.81,
+          "max": 18.82
+        }
+      }
     }
   ]
 }
