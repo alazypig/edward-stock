@@ -269,6 +269,95 @@
           "max": 18.82
         }
       }
+    },
+    {
+      "uuid": "311d6e40-f4a3-438e-ab62-bc644671bcdd",
+      "date": "2026-11-27",
+      "stockNumber": "603680",
+      "stockName": "今创集团",
+      "price": 10.42,
+      "future": "long",
+      "comment": "",
+      "industry": [
+        "轨交设备"
+      ],
+      "notion": [
+        "高铁"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 8,
+          "max": 8.8
+        },
+        "neutral": {
+          "min": 10.8,
+          "max": 12.4
+        },
+        "optimistic": {
+          "min": 13.7,
+          "max": 15.4
+        }
+      }
+    },
+    {
+      "uuid": "5ce81364-9e28-4a1f-8b4c-d7b75fb205fe",
+      "date": "2026-11-27",
+      "stockNumber": "603703",
+      "stockName": "盛洋科技",
+      "price": 8.87,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "光学光电子"
+      ],
+      "notion": [
+        "铜缆高速连接",
+        "商业航天"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 4.2,
+          "max": 5
+        },
+        "neutral": {
+          "min": 7,
+          "max": 8
+        },
+        "optimistic": {
+          "min": 8.8,
+          "max": 10.2
+        }
+      }
+    },
+    {
+      "uuid": "0027f090-80dd-4b77-aae5-eec6150448d7",
+      "date": "2026-11-27",
+      "stockNumber": "002181",
+      "stockName": "粤传媒",
+      "price": 8.87,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "出版"
+      ],
+      "notion": [
+        "AI视频",
+        "短剧游戏"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 4.2,
+          "max": 5
+        },
+        "neutral": {
+          "min": 6,
+          "max": 6.8
+        },
+        "optimistic": {
+          "min": 8.1,
+          "max": 9.2
+        }
+      }
     }
   ]
 }
