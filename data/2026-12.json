@@ -1,0 +1,64 @@
+{
+  "stockData": [
+    {
+      "uuid": "195abbbf-de40-4593-a4d9-d60d12d6745a",
+      "date": "2026-12-18",
+      "stockNumber": "000815",
+      "stockName": "美利云",
+      "price": 14.45,
+      "future": "long",
+      "comment": "",
+      "industry": [
+        "通信服务"
+      ],
+      "notion": [
+        "东数西算",
+        "算力租赁"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 3.5,
+          "max": 4.5
+        },
+        "neutral": {
+          "min": 8,
+          "max": 11
+        },
+        "optimistic": {
+          "min": 17,
+          "max": 22
+        }
+      }
+    },
+    {
+      "uuid": "41948994-bae4-41ee-953b-af5098e535e5",
+      "date": "2026-12-18",
+      "stockNumber": "国风新材",
+      "stockName": "000859",
+      "price": 7.77,
+      "future": "none",
+      "comment": "MLCC风险还是比较大的",
+      "industry": [
+        "塑料"
+      ],
+      "notion": [
+        "芯片",
+        "MLCC"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 5.8,
+          "max": 6.8
+        },
+        "neutral": {
+          "min": 8,
+          "max": 9.5
+        },
+        "optimistic": {
+          "min": 10.5,
+          "max": 12.5
+        }
+      }
+    }
+  ]
+}
