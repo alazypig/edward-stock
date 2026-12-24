@@ -59,6 +59,36 @@
           "max": 12.5
         }
       }
+    },
+    {
+      "uuid": "262afe72-412d-4848-b37d-e9049e1e4ee5",
+      "date": "2026-12-24",
+      "stockNumber": "002440",
+      "stockName": "闰土股份",
+      "price": 10.68,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "化学制品"
+      ],
+      "notion": [
+        "染料",
+        "2026中报预增"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 7,
+          "max": 8.5
+        },
+        "neutral": {
+          "min": 10.5,
+          "max": 12.5
+        },
+        "optimistic": {
+          "min": 16,
+          "max": 18.5
+        }
+      }
     }
   ]
 }
