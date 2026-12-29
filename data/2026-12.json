@@ -89,6 +89,36 @@
           "max": 18.5
         }
       }
+    },
+    {
+      "uuid": "5cb73dce-b03e-4267-8761-45cb51eb8863",
+      "date": "2026-12-29",
+      "stockNumber": "000948",
+      "stockName": "南天信息",
+      "price": 15.05,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "软件开发"
+      ],
+      "notion": [
+        "AI应用",
+        "数字经济"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 11.3,
+          "max": 12.6
+        },
+        "neutral": {
+          "min": 15.2,
+          "max": 16.6
+        },
+        "optimistic": {
+          "min": 20,
+          "max": 21.5
+        }
+      }
     }
   ]
 }
