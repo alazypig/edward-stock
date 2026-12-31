@@ -119,6 +119,35 @@
           "max": 21.5
         }
       }
+    },
+    {
+      "uuid": "0063a851-f57d-4a29-b14f-7aecd25120ae",
+      "date": "2026-12-29",
+      "stockNumber": "605577",
+      "stockName": "龙版传媒",
+      "price": 15.13,
+      "future": "none",
+      "comment": "",
+      "industry": [
+        "出版"
+      ],
+      "notion": [
+        "AI视频"
+      ],
+      "valuation": {
+        "conservative": {
+          "min": 10,
+          "max": 11.2
+        },
+        "neutral": {
+          "min": 13.3,
+          "max": 14.5
+        },
+        "optimistic": {
+          "min": 17.5,
+          "max": 19
+        }
+      }
     }
   ]
 }
